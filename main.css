@@ -1,0 +1,465 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+/* #################### home start ####################### */
+.home{
+    /* background-color: gray; */
+    background-color: rgba(0, 0, 0, 0.5);
+    background-image: url(./images/slider-02.jpg);
+    height: 100vh;
+    position: sticky;
+
+}
+
+.nav{
+    
+    /* background-color: orange; */
+    display: flex;
+    padding: 20px;
+}
+
+.navLeft{
+    margin-left: 200px;
+    /* display: inline; */
+    color: #ff305b;
+
+}
+
+.navRight{
+    display: flex;
+    margin-left: 500px;
+}
+
+
+.navRight a{
+    text-decoration: none;
+    list-style: none;
+    font-size: 20px;
+    color: white;
+}
+
+.navRight ul{
+    display: flex;
+    list-style: none;
+   gap: 20px;
+}
+
+.homeContent{
+    
+    text-align: center;
+    color: #ff305b;
+    position: absolute;
+    top: 250px;
+    left: 45%;
+}
+
+.homeContent h1{
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.homeContent h2{
+    color: white;
+    margin: 20px;
+   
+}
+
+.homeContent p{
+    color: white;
+    font-size: 20px;
+    margin: 20px;
+}
+
+.home .nav .navRight span{
+    color: #ff305b;
+}
+/* ####################### home end ########################## */
+
+
+/* ####################### About Start ######################## */
+
+.container{
+    width: 80%;
+   
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+}
+
+.sections{
+    padding: 50px;
+    margin-top: 50px;
+
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+.clr{
+    clear: both;
+}
+/* ########################## */
+
+
+#about .fokir-photo{
+    width: 30%;
+    
+
+}
+
+#about .fokir-photo .porfile-social{
+
+    border: 5px solid #555555;
+    border-radius: 5px;
+}
+
+#about .fokir-photo .porfile-social .fokir-image{
+
+    position: relative;
+    top: 15px;
+    left: 15px;
+    overflow: hidden;
+
+}
+
+#about .fokir-photo .porfile-social .fokir-image .social-layers{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    top: 100%;
+    left: 0%;
+    border-radius: 5px;
+    transition: all 0.3s ;
+}
+
+#about .fokir-photo .porfile-social .fokir-image:hover .social-layers{
+
+    top: 0%;
+
+}
+
+#about .fokir-photo .porfile-social .fokir-image img{
+    width: 100%;
+    border-radius: 5px;
+}
+
+
+#about .fokir-photo .porfile-social .fokir-image .social-layers .social-media{
+
+    position: absolute;
+    
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+#about .fokir-photo .porfile-social .fokir-image .social-layers .social-media a{
+
+    color: white;
+    font-size: 18px;
+    margin-right: 5px;
+    transition: all 0.5s;
+
+}
+
+#about .fokir-photo .porfile-social .fokir-image .social-layers .social-media a:hover{
+    color: #ff305b;
+}
+
+#about .fokir-info{
+    width: 60%;
+    margin-left: 50px;
+
+}
+
+#about .fokir-info .fokir-details h2{
+    font-size: 34px;
+    line-height: 22px;
+    font-weight: 600px;
+    margin-bottom: 25px;
+    border-left: 6px solid #ff305b;
+}
+
+#about .fokir-info .fokir-details p{
+    color: #555;
+    line-height: 25px;
+    margin-bottom: 15px;
+
+
+}
+
+#about .fokir-info .fokir-details hr{
+    border: 1px dashed #555;
+    margin-bottom: 15px;
+
+}
+
+#about .fokir-info .fokir-more ul li {
+    float: left;
+    width: 40%;
+    margin-top: 15px;
+
+} 
+
+#about .fokir-info .fokir-more ul{
+    margin-bottom: 15px;
+}
+
+#about .fokir-info .fokir-more ul li span{
+    font-weight: bold;
+    margin-right: 5px;
+
+}
+
+#about .fokir-info .fokir-cv button{
+    background-color: #ff305b;
+    padding: 10px 20px;
+    color: white;
+    font-size: 17px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+
+#about .fokir-info .fokir-cv button:hover{
+   background-color: red;
+}
+
+
+/* ################################ about end ############################# */
+
+
+/* ################################ our services start ############################# */
+
+.services{
+    
+  background-color: #eee;
+   
+
+}
+.content{
+    margin: auto;
+    width: 80%;
+    display: flex;
+    text-align: center;
+    margin-left: 190px;
+}
+.services .title h1{
+    
+    margin: auto;
+    text-align: center;
+    font-size: 40px;
+    margin-top: 50px;
+    position: relative;
+    margin-bottom: 20px;
+
+  
+}
+.services .title h1::after .services .title h1::before{
+    content: "";
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+
+}
+.services .title h1::after
+{
+    content: "";
+    width: 100px;
+    height: 2px;
+    background-color: #ff305b;
+  
+    bottom: -10;
+
+}
+.services .title h1::before{
+    content: "";
+    width: 80px;
+    height: 12px;
+   
+    border-top: 2px solid #ff305b;
+    border-bottom: 2px solid #ff305b;
+    bottom: -16px;
+
+}
+
+.services .content .cap1{
+    width: 25%;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    text-align: center;
+    /* margin-left: 150px; */
+    transition: all 0.3s ;
+    padding: 20px;
+    border-radius: 7px;
+
+}
+.services .content .cap1:hover{
+    background-color: #fff;
+
+}
+
+.services .content .cap1 .icon{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #ff305b;
+    font-size: 60px;
+    transition: all 0.3s;
+}
+
+.services .content .cap1:hover .icon{
+    transform: scale(1.2);
+}
+
+.services .content .cap1 h2{
+    margin-top: 20px;
+    margin-bottom: 20px
+}
+
+
+.services .content .cap2{
+    width: 25%;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    text-align: center;
+    /* margin-left: 150px; */
+    transition: all 0.3s ;
+    padding: 20px;
+    border-radius: 7px;
+
+}
+
+.services .content .cap2:hover{
+    background-color: #fff;
+
+}
+
+.services .content .cap2 .icon{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #ff305b;
+    font-size: 60px;
+    transition: all 0.3s;
+}
+
+.services .content .cap2:hover .icon{
+    transform: scale(1.2);
+}
+
+.services .content .cap2 h2{
+    margin-top: 20px;
+    margin-bottom: 20px
+}
+
+
+.services .content .cap3{
+    width: 25%;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    text-align: center;
+    /* margin-left: 150px; */
+    transition: all 0.3s ;
+    padding: 20px;
+    border-radius: 7px;
+
+}
+
+.services .content .cap3:hover{
+    background-color: #fff;
+
+}
+
+
+.services .content .cap3 .icon{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #ff305b;
+    font-size: 60px;
+    transition: all 0.3s;
+}
+
+.services .content .cap3:hover .icon{
+    transform: scale(1.2);
+}
+
+.services .content .cap3 h2{
+    margin-top: 20px;
+    margin-bottom: 20px
+}
+
+
+.services .content .cap4{
+    width: 25%;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    text-align: center;
+    /* margin-left: 150px; */
+    transition: all 0.3s ;
+    padding: 20px;
+    border-radius: 7px;
+
+}
+
+.services .content .cap4:hover{
+    background-color: #fff;
+
+}
+
+.services .content .cap4 .icon{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #ff305b;
+    font-size: 60px;
+    transition: all 0.3s;
+}
+
+.services .content .cap4:hover .icon{
+    transform: scale(1.2);
+}
+
+.services .content .cap4 h2{
+    margin-top: 20px;
+    margin-bottom: 20px
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
